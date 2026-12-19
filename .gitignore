@@ -1,0 +1,11 @@
+# Xcode / Build outputs
+*.xcodeproj/
+*.xcworkspace/
+build/
+DerivedData/
+Payload/
+*.ipa
+
+# macOS / Linux
+.DS_Store
+*~

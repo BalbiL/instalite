@@ -1,0 +1,26 @@
+/* Instalite CSS — v1.0.0 */
+
+/* Masque immédiatement tout lien vers le flux Reels ou l'onglet Reels des profils */
+a[href="/reels"],
+a[href="/reels/"],
+a[href^="/reels/"],
+a[href$="/reels"],
+a[href$="/reels/"] {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+/* Éléments marqués dynamiquement par instalite.js */
+[data-instalite-hidden="true"] {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+/* Mode Reel unique (ex: reçu en DM sur /reel/<id>/) : empêche le scroll vers un autre Reel */
+html[data-instalite-single-reel="true"],
+html[data-instalite-single-reel="true"] body {
+  overscroll-behavior-y: none !important;
+  touch-action: manipulation !important;
+}
